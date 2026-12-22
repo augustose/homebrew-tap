@@ -1,6 +1,6 @@
 cask "speakrate" do
-  version "1.3.0"
-  sha256 "586658a59d29816273e466806c37db1d3be0935bf5671fb430f558713690cd0a"
+  version "1.4.0"
+  sha256 "2a3d698844f11c6e6b5df9dd53d8b078d82cc82d1328efd1cd01aed0c0ba3abe"
 
   url "https://github.com/augustose/SpeakRate/releases/download/v#{version}/SpeakRate-v#{version}-arm64.zip"
   name "SpeakRate"
